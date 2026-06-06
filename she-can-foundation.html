@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She Can Foundation — Contact Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --rose: #D4537E; --rose-lt: #FBEAF0; --rose-dk: #72243E;
+      --teal: #1D9E75; --teal-lt: #E1F5EE; --teal-dk: #085041;
+      --ink: #2C2C2A; --muted: #888780; --surface: #FDFCF9;
+      --white: #FFFFFF; --border: rgba(44,44,42,0.12);
+    }
+    body { font-family: 'DM Sans', sans-serif; background: var(--surface); color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; }
+    header { padding: 2.5rem 2rem 1.5rem; display: flex; align-items: center; gap: 1rem; border-bottom: 1px solid var(--border); }
+    .logo-mark { width: 44px; height: 44px; border-radius: 50%; background: var(--rose); display: flex; align-items: center; justify-content: center; }
+    .logo-mark svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; }
+    .brand h1 { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 600; }
+    .brand p { font-size: 0.78rem; font-weight: 300; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 1px; }
+    .hero { background: linear-gradient(120deg, var(--rose-lt) 0%, var(--teal-lt) 100%); padding: 3.5rem 2rem 3rem; text-align: center; }
+    .hero h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 600; }
+    .hero h2 em { font-style: italic; color: var(--rose); }
+    .hero p { margin-top: 0.75rem; font-size: 1rem; font-weight: 300; color: var(--muted); }
+    main { flex: 1; display: flex; justify-content: center; padding: 3rem 1.5rem 4rem; }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 2.5rem 2.25rem; width: 100%; max-width: 480px; box-shadow: 0 4px 32px rgba(44,44,42,0.06); }
+    .card-title { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--rose-dk); margin-bottom: 0.25rem; }
+    .card-sub { font-size: 0.82rem; color: var(--muted); margin-bottom: 1.75rem; font-weight: 300; }
+    .field { margin-bottom: 1.25rem; }
+    label { display: block; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.4rem; }
+    input[type="text"], input[type="email"], textarea { width: 100%; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; color: var(--ink); background: var(--surface); outline: none; transition: border-color 0.2s, box-shadow 0.2s; }
+    input[type="text"]:focus, input[type="email"]:focus, textarea:focus { border-color: var(--rose); box-shadow: 0 0 0 3px rgba(212,83,126,0.12); background: var(--white); }
+    textarea { resize: vertical; min-height: 110px; }
+    .btn { width: 100%; margin-top: 0.5rem; padding: 0.85rem 1.5rem; background: var(--rose); color: #fff; border: none; border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: background 0.2s; }
+    .btn:hover { background: var(--rose-dk); }
+    .success { display: none; text-align: center; padding: 2rem 0 1rem; }
+    .success-icon { width: 56px; height: 56px; border-radius: 50%; background: var(--teal-lt); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; }
+    .success-icon svg { width: 26px; height: 26px; stroke: var(--teal); stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .success h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--teal-dk); margin-bottom: 0.4rem; }
+    .success p { font-size: 0.9rem; color: var(--muted); font-weight: 300; }
+    footer { padding: 1.25rem 2rem; border-top: 1px solid var(--border); text-align: center; font-size: 0.75rem; color: var(--muted); }
+    footer a { color: var(--rose); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-mark">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M12 14c-5 0-8 2-8 3v1h16v-1c0-1-3-3-8-3z"/></svg>
+    </div>
+    <div class="brand">
+      <h1>She Can Foundation</h1>
+      <p>Empowering Women &amp; Girls</p>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h2>Every voice <em>matters.</em><br>Every story counts.</h2>
+    <p>We'd love to hear from you.</p>
+  </div>
+
+  <main>
+    <div class="card">
+      <p class="card-title">Get in Touch</p>
+      <p class="card-sub">Fill in the form below and our team will respond within 2 business days.</p>
+
+      <div id="form-wrap">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="e.g. Priya Sharma" />
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell us how we can help..."></textarea>
+        </div>
+        <button class="btn" onclick="submitForm()">Submit</button>
+      </div>
+
+      <div class="success" id="success-msg">
+        <div class="success-icon">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3>Form Submitted Successfully</h3>
+        <p>Thank you for reaching out! We'll get back to you soon.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 She Can Foundation &nbsp;&middot;&nbsp;
+    <a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp;
+    <a href="#">Contact</a>
+  </footer>
+
+  <script>
+    function submitForm() {
+      document.getElementById('form-wrap').style.display = 'none';
+      document.getElementById('success-msg').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
